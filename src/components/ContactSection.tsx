@@ -104,7 +104,7 @@ const ContactSection = () => {
   className="text-center"
 >
   <a
-    href="/resume2026.pdf"
+    href="/resume2027.pdf"
     download="Abhishek_Pathak_Resume.pdf"
     className="inline-block"
   >
