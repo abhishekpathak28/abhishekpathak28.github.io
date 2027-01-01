@@ -120,7 +120,7 @@ const ContactSection = () => {
   </a>
 
   <p className="mt-4 text-muted-foreground text-sm font-body">
-    PDF • Updated January 2026
+    PDF • Updated January 2027
   </p>
 </motion.div>
 
